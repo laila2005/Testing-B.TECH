@@ -1,0 +1,103 @@
+
+
+Faculty of Engineering Technology 
+Computer Science Program 
+CET217-Software Testing and Quality Assurance 2025-2-Eng 
+Spring 2026 – Phase 1 Requirements 
+ 
+Page 1 of 2 
+ 
+FINAL PROJECT GUIDELINES 
+ 
+1. Group Formation & Submission Rules 
+• Group Size: Groups of 3 students (FROM THE SAME LAB)—no exceptions. 
+• Registration: Group name and chosen project must be submitted by (14-April-2026). 
+• Submission: All deliverables must be submitted before each discussion session. 
+• Participation: All members must be present. Every member must speak in BOTH discussions. 
+Silent members will receive a 0 for that phase. 
+• Originality: Every Test Plan, Automation Script, or project file must be a unique design. Identical 
+files from different groups will result in a zero for both groups. 
+ 
+2. Project Timeline (April 11, 2026 – May 10, 2026) 
+ Date Milestone 
+ 11-April-2026 Project announced—read guidelines carefully. 
+ 12-April-2026 Submit group members list + chosen project to the instructor. 
+ 13-April-2026 – 23-April-2026 Work on Phase 1 deliverables. 
+ 24-April-2026 PHASE 1 DISCUSSION 
+ 25-April-2026 – 01-May-2026 Work on Phase 2 deliverables. 
+ 10-May-2026 PHASE 2 DISCUSSION – Final report due. 
+What to prepare for Phase 1 Discussion: 
+• Completed Phase 1 deliverables for your chosen project. 
+• A working simulation using "Software Testing Automation Tools" (where applicable) 
+demonstrating Phase 1 tasks. 
+• A short slide deck (5–8 slides) summarizing the project goal, progress so far, and the plan for 
+Phase 2. 
+• Self-study is mandatory – Every project has a self-study component. 
+• Note: Every group member must be able to answer questions about ANY part of the project. 
+What to prepare for Phase 2 Discussion: 
+• All Phase 2 deliverables for your chosen project completed and polished. 
+• A final presentation (10–15 slides) covering the problem, test design, implementation, testing 
+results, and conclusions. 
+• A live demonstration of your "Software Testing Automation Tools" simulation and/or from your 
+Team Choice. 
+• A final written report (3–5 pages) submitted digitally before the session. 
+• Note: Every group member must present a section and answer individual questions. 
+ 
+ 
+ 
+
+Faculty of Engineering Technology 
+Computer Science Program 
+CET217-Software Testing and Quality Assurance 2025-2-Eng 
+Spring 2026 – Phase 1 Requirements 
+ 
+Page 2 of 2 
+ 
+ 
+3. Project Ideas 
+Choose ONE of the following 10 project ideas from the Google Form links on the LMS. Ensure your 
+chosen project incorporates the testing approaches covered in the lectures, such as Requirements-
+Based Testing, Risk-Based Testing, Model-Based Testing, Exploratory Testing, or Keyword-Driven Testing. 
+Carefully review the tasks for each phase and the required deliverables on the LMS. 
+ 
+4. Final Report Template 
+Your Phase 2 written report must follow this exact structure (3–5 pages, Arial or Times New Roman 
+12pt, 1.5 line spacing): 
+Section Content 
+Cover Page Course name, project title, client name, group members, student IDs, date. 
+1. Introduction 
+Brief overview of the client scenario, the software problem to be solved, and 
+your team's quality assurance objectives. 
+2. Testing 
+Methodology 
+Your design decisions: Testing approach (e.g., Agile, V-Model, Risk-Based), test 
+case design, and tool selection. Justify every choice in the context of the client's 
+needs. 
+3. Implementation 
+Step-by-step description of how you configured your test environment and 
+automation scripts, including tool commands and screenshots. 
+4. Testing & Results 
+Results of all test executions, defect logs, or automation captures — did the 
+software perform as the client required without critical failures? 
+5. Challenges & 
+Solutions 
+Problems you encountered during the testing lifecycle (e.g., unclear 
+requirements, integration issues) and how you solved them. 
+6. Conclusion 
+Summary of what was delivered to the client, what you learned about software 
+quality control, and what you would improve. 
+References 
+All resources used: Testing documentation, textbooks, websites (IEEE or APA 
+format). 
+ 
+Important Notes 
+• Groups that do not attend their discussion session will receive a ZERO for that phase. 
+• All project files and automation scripts must open and run correctly—broken files will not be 
+graded. 
+• Screenshots must be clear, readable, and properly labeled. 
+• Do not copy from other groups — each group's testing strategy and artifact design must be 
+100% original. 
+ 
+ 
+ 
+ 

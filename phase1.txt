@@ -1,0 +1,99 @@
+
+
+Exploratory Testing 
+Bug Hunt
+Target system: B.TECH E‑commerce (production). 
+Team: Judy Adham, Laila Mohamed. 
+Objective: perform a focused quality audit of high‑traffic user journeys to 
+uncover functional, performance and UI defects that impact acquisition, 
+conversion and user trust.
+
+Approach & Testing Methodology
+Session‑Based Test 
+Management (SBTM)
+Time‑boxed exploratory sessions with 
+charters, notes and debriefs to 
+maximise coverage and rapid learning.
+Techniques
+•Heuristic evaluation: 
+Consistency, Error prevention
+•Boundary value analysis: OTP, 
+search and input limits
+•Localization testing: RTL ↔ LTR 
+transitions
+Tools
+Manual exploration supported by 
+Browser DevTools — Network an 
+performance
+
+Defect 1 — Functional Blocker (High 
+Severity)
+Issue: valid 6‑digit OTP is rejected during authentication, preventing account access.    
+ Observation: system fails to accept correct codes consistently; behaviour reproducible across sessions.    
+ Impact: critical blocker — prevent user onboarding, stops transaction flows and trust.   
+ Immediate priority: reproduce steps, capture network trace (request/response), and preserve logs for security and 
+developer triage.
+
+
+
+Defect 2 — Performance Latency (Medium 
+Severity)
+Symptom: navigation to cart and add‑to‑cart actions exceed 5s (per DevTools measurement).        
+Observation: delay appears during session update and server response — likely server‑side processing or 
+DB query overhead.       
+01
+steps
+Start session → add item → click cart → measure time in 
+Network/Performance.
+02
+Technical audit notes
+Collect Server timings, DB slow logs, and examine session update 
+endpoints for synchronous write locks.
+
+
+
+Defect 3 — UI/UX Inconsistency (Low 
+Severity)
+Issue: Inconsistent presentation of color variants — mixed circular swatches and text‑based chips within 
+the same category.     
+Observation: visual mismatch on product listing and PDP; spacing and alignment vary between variants.     
+Impact: violates design system consistency, reduces perceived polish and may confuse users when 
+scanning options.   
+ Recommended: map component variants in the design system, standardize to one control, and add visual regression tests.
+
+
+
+Phase 1 Progress — Completed
+Target selection
+High‑impact user journeys chosen: 
+auth, cart, checkout, product 
+discovery.
+Defect log
+Initial triage and severity assignment 
+for each finding; evidence attached.
+Exploratory 
+charters
+Three primary charters executed 
+with session notes and debrief 
+artifacts.
+
+Phase 2 — Deep Dive Plan
+Next steps: run 5 additional 
+focused sessions targeting:
+- Checkout and Payment gateway 
+integrations 
+•Investigate server-side latency
+•Cross‑browser verification: Chrome 
+vs Safari vs Firefox current test was 
+on Brave Browser
+
+Conclusion & Q&A
+Summary: exploratory testing uncovered defects across 
+Functionality, Performance and Usability. Each team member 
+contributed to discovery, documentation and severity 
+assessment.     
+Next: begin Phase 2 charters, deliver final report, and execute 
+regression checks after remediation.   
+TIMELINE: 2 WEEKSPRIORITY: OTP → CART → UIOWNERS: JUDY, LAILA
+ Ready for questions and live demo of OTP failure and UI 
+inconsistency now.
